@@ -1,0 +1,17 @@
+{
+  "signups": 20000,
+  "compared": 11712,
+  "compare_rate_pct": 58.56,
+  "clickout_rate_of_compared_pct": 57.97,
+  "purchase_rate_pct": 11.15,
+  "purchase_of_clickout_pct": 32.86,
+  "repeat_30d_pct": 15.37,
+  "alert_optin_pct": 27.88,
+  "repeat_alert_pct": 22.81,
+  "repeat_no_alert_pct": 12.49,
+  "best_channel_repeat": "Referral",
+  "best_channel_repeat_pct": 19.16,
+  "paid_compare_pct": 50.7,
+  "organic_compare_pct": 64.36,
+  "scenario_extra_repeat_users": 928
+}

@@ -1,0 +1,13 @@
+{
+  "orders": 15000,
+  "gmv_inr": 30413381,
+  "total_discount_inr": 3272959,
+  "leakage_inr": 422009,
+  "leakage_pct_of_discount": 12.89,
+  "leakage_pct_of_gmv": 1.39,
+  "orders_with_leakage": 2687,
+  "orders_over_cap": 1432,
+  "ineligible_orders": 1007,
+  "recovered_at_85pct_block_inr": 358707,
+  "avg_discount_pct": 12.33
+}

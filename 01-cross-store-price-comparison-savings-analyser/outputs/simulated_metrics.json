@@ -1,0 +1,14 @@
+{
+  "listings": 7197,
+  "skus": 900,
+  "stores": 40,
+  "avg_saving_vs_median_pct": 19.21,
+  "median_spread_pct": 46.83,
+  "skus_saving_over_15pct": 599,
+  "landed_ranking_extra_saving_per_sku_inr": 18.63,
+  "landed_ranking_better_skus": 217,
+  "stale_best_price_skus": 194,
+  "stale_share_pct": 8.48,
+  "top_category": "Beauty",
+  "top_category_saving_pct": 19.75
+}

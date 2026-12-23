@@ -1,0 +1,13 @@
+channel,intent,users,compare_rate,purchase_rate,repeat_rate
+Organic,Coupon hunt,2792,0.5956,0.1178,0.1615
+Organic,Price check,3603,0.7002,0.1321,0.1687
+Organic,Product discovery,1595,0.5994,0.1129,0.1549
+Paid,Coupon hunt,2148,0.4586,0.0819,0.1406
+Paid,Price check,2814,0.576,0.1112,0.1429
+Paid,Product discovery,1188,0.431,0.0875,0.1086
+Referral,Coupon hunt,1041,0.6551,0.1287,0.195
+Referral,Price check,1278,0.7535,0.1275,0.2003
+Referral,Product discovery,594,0.6751,0.1448,0.1667
+Social,Coupon hunt,1024,0.4141,0.084,0.1328
+Social,Price check,1324,0.5438,0.1027,0.1367
+Social,Product discovery,599,0.4374,0.0801,0.1002
